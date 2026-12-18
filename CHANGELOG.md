@@ -9,3 +9,5 @@
   opciones de personalización, API REST).
 - `docs/infrastructure.md`: estado conocido de la infraestructura y límites
   de acceso de este entorno.
+- `mods/00-test-badge`: userscript de prueba para validar el flujo
+  push → autoupdate de Tampermonkey → cambio visible en el panel real.
