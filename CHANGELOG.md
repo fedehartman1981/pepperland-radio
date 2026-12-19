@@ -14,3 +14,6 @@
 - `mods/01-sort-media-by-title`: ordena el Media Manager por el texto
   visible (Artista - Título) en vez de por nombre de archivo, reescribiendo
   el parámetro `sort` del pedido a la API de archivos.
+- `mods/02-bulk-art-upload`: botón "Aplicar portada a selección" que
+  automatiza Editar → Portada del álbum → Guardar para cada archivo
+  tildado, evitando subir la misma portada uno por uno.
