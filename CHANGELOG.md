@@ -17,3 +17,5 @@
 - `mods/02-bulk-art-upload`: botón "Aplicar portada a selección" que
   automatiza Editar → Portada del álbum → Guardar para cada archivo
   tildado, evitando subir la misma portada uno por uno.
+- `mods/03-bulk-set-album`: botón "Aplicar álbum a selección" que
+  automatiza Editar → campo Álbum → Guardar para cada archivo tildado.
