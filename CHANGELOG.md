@@ -11,3 +11,6 @@
   de acceso de este entorno.
 - `mods/00-test-badge`: userscript de prueba para validar el flujo
   push → autoupdate de Tampermonkey → cambio visible en el panel real.
+- `mods/01-sort-media-by-title`: ordena el Media Manager por el texto
+  visible (Artista - Título) en vez de por nombre de archivo, reescribiendo
+  el parámetro `sort` del pedido a la API de archivos.
